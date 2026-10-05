@@ -1,0 +1,34 @@
+# Talent Acquisition Domain Configuration
+
+experiment:
+  name: talent_domain
+  domain: talent
+  dataset: Resume
+  
+data:
+  dataset_path: /Users/jiazhu/Documents/ZJNU/EvoScientist/AAAI2027-2/data/resume
+  batch_size: 100
+  num_tasks: 300
+  
+agents:
+  num_agents: 5
+  capability_dim: 5
+  agent_types:
+    - reasoning
+    - knowledge_retrieval
+    - data_analysis
+    - text_generation
+    - domain_expertise
+  
+coalition:
+  theta_merge: 0.35
+  theta_split: 0.65
+  max_iterations: 20
+  
+routing:
+  beta: 0.08  # Lower cost for talent matching
+  
+output:
+  output_dir: /Users/jiazhu/Documents/ZJNU/EvoScientist/AAAI2027-2/artifacts
+  save_logs: true
+  save_metrics: true

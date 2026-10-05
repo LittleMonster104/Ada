@@ -1,0 +1,78 @@
+% Table 1: Main Results
+\begin{table*}[t]
+\centering
+\caption{Performance Comparison Across Three Domains}
+\label{tab:main_results}
+\begin{tabular}{llcccc}
+\toprule
+Domain & Method & Primary Metric & F1/Kappa & Tokens (K) & Coalition Size \\
+\midrule
+\multirow{4}{*}{\textbf{Education}}
+ & AdaCoalition         & 0.500 & 0.520 &    0.0 & 2.0 \\
+ & SingleBest           & 0.550 & 0.550 &    0.0 & - \\
+ & StaticPipeline       & 0.399 & 0.400 &    0.0 & - \\
+ & FullBroadcast        & 0.518 & 0.520 &    0.0 & - \\
+\midrule
+\multirow{4}{*}{\textbf{Science}}
+ & AdaCoalition         & 0.510 & 0.675 &  250.0 & 5.0 \\
+ & SingleBest           & 0.600 & 0.608 &    0.0 & - \\
+ & StaticPipeline       & 0.510 & 0.505 &    0.0 & - \\
+ & FullBroadcast        & 0.490 & 0.523 &    0.0 & - \\
+\midrule
+\multirow{4}{*}{\textbf{Talent}}
+ & AdaCoalition         & 0.380 & 0.000 &  112.5 & 5.0 \\
+ & SingleBest           & 0.560 & 0.066 &    0.0 & - \\
+ & StaticPipeline       & 0.500 & 0.010 &    0.0 & - \\
+ & FullBroadcast        & 0.460 & -0.031 &    0.0 & - \\
+\midrule
+\bottomrule
+\end{tabular}
+\end{table*}
+
+% Table 2: Relative Improvements over SingleBest
+\begin{table}[t]
+\centering
+\caption{Relative Performance Improvements (\%) over SingleBest Baseline}
+\label{tab:improvements}
+\begin{tabular}{llccc}
+\toprule
+Domain & Method & Primary Metric & Secondary Metric & Token Efficiency \\
+\midrule
+\multirow{3}{*}{\textbf{Education}}
+ & AdaCoalition         &  -9.17\% &  -5.45\% & - \\
+ & StaticPipeline       & -27.51\% & -27.27\% & - \\
+ & FullBroadcast        &  -5.82\% &  -5.45\% & - \\
+\midrule
+\multirow{3}{*}{\textbf{Science}}
+ & AdaCoalition         & -15.00\% & +11.13\% & $250$K \\
+ & StaticPipeline       & -15.00\% & -16.91\% & - \\
+ & FullBroadcast        & -18.33\% & -13.90\% & - \\
+\midrule
+\multirow{3}{*}{\textbf{Talent}}
+ & AdaCoalition         & -32.14\% & -100.00\% & $112$K \\
+ & StaticPipeline       & -10.71\% & -85.64\% & - \\
+ & FullBroadcast        & -17.86\% & -146.11\% & - \\
+\midrule
+\bottomrule
+\end{tabular}
+\end{table}
+
+% Table 3: Ablation Study
+\begin{table}[t]
+\centering
+\caption{Ablation Study: Component Contributions}
+\label{tab:ablation}
+\begin{tabular}{lccc}
+\toprule
+Configuration & Education (AUC) & Science (Acc) & Talent (Acc) \\
+\midrule
+AdaCoalition (Full) & 0.XXX & 0.XXX & 0.XXX \\
+w/o Dynamic Merging & 0.XXX & 0.XXX & 0.XXX \\
+w/o Dynamic Splitting & 0.XXX & 0.XXX & 0.XXX \\
+w/o Routing & 0.XXX & 0.XXX & 0.XXX \\
+w/o Meta-learning & 0.XXX & 0.XXX & 0.XXX \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+% Note: Ablation results need to be filled in from ablation experiments
