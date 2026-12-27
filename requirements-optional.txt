@@ -1,0 +1,6 @@
+-r requirements.txt
+# Loading the public HotpotQA training shard.
+pyarrow==25.0.0
+# Optional CPU semantic receiver experiments.
+onnxruntime==1.27.0
+tokenizers==0.22.2
