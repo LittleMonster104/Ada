@@ -1,0 +1,7 @@
+-r requirements.txt
+pyarrow==25.0.0
+ijson==3.5.0
+scipy==1.17.1
+onnxruntime==1.27.0
+tokenizers==0.22.2
+transformers==5.13.1

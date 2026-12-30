@@ -1,0 +1,50 @@
+{
+  "hot": {
+    "questions": 256,
+    "first_complete": 249,
+    "bridge_complete": 249,
+    "changed_sets": 21,
+    "distractors_only": 21,
+    "coverage_gains": 0,
+    "coverage_losses": 0,
+    "two_supports": {
+      "questions": 256,
+      "first_sender_retained_support": 248,
+      "other_support_also_retrieved": 242
+    }
+  },
+  "mus": {
+    "questions": 256,
+    "first_complete": 202,
+    "bridge_complete": 202,
+    "changed_sets": 12,
+    "distractors_only": 8,
+    "coverage_gains": 2,
+    "coverage_losses": 2,
+    "two_supports": {
+      "questions": 229,
+      "first_sender_retained_support": 211,
+      "other_support_also_retrieved": 188
+    }
+  },
+  "holdout": {
+    "questions": 650,
+    "first_complete": 639,
+    "bridge_complete": 641,
+    "changed_sets": 38,
+    "distractors_only": 36,
+    "coverage_gains": 2,
+    "coverage_losses": 0,
+    "oracle_complete": 644,
+    "repairable_first_misses": 5
+  },
+  "mus_remainder_four_supports": {
+    "questions": 398,
+    "first_complete": 29,
+    "bridge_complete": 52,
+    "changed_sets": 78,
+    "distractors_only": 26,
+    "coverage_gains": 23,
+    "coverage_losses": 0
+  }
+}
