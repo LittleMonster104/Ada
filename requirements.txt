@@ -1,2 +1,0 @@
-# Offline replay of recorded scores and all table tests.
-numpy==2.4.6
